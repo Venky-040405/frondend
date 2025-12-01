@@ -1,0 +1,236 @@
+* {
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-end;
+    background: transparent;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#form {
+    height: 500px;
+    width: 800px;
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 50px;
+    box-shadow: inset;
+}
+
+.one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+input {
+    height: 30px;
+    width: 300px;
+    border-radius: 10px;
+    line-height: 30px;
+    font-size: 20px;
+}
+
+label {
+    font-size: 20px;
+    margin: 0px 20px;
+}
+
+.btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: large;
+    cursor: pointer;
+    height: 30px;
+    font-weight: lighter;
+}
+
+.btns:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.btn2s:hover {
+    background-color: rgb(184, 184, 184);
+    color: rgb(0, 0, 0);
+}
+
+.firstpg {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: all 10s ease;
+}
+
+.secondpg {
+    display: flex;
+    height: 480px;
+    flex-direction: column;
+    margin-right: 10px;
+    justify-content: center;
+    background-color: azure;
+    border-radius: 10px;
+    transition: all 10s ease;
+}
+
+.title {
+    font-size: 40px;
+}
+
+
+.title2 {
+    text-align: center;
+    font-size: large;
+}
+
+#p {
+    margin-top: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px;
+    border-radius: 10px;
+    background-color: rgb(0 173 0 / 87%);
+    color: rgb(255 255 255);
+    height: 50px;
+    font-size: larger;
+    width: 400px;
+    position: absolute;
+    top: 10px;
+}
+
+#pe {
+    margin-top: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px;
+    border-radius: 10px;
+    background-color: rgb(207, 1, 1);
+    color: #ffffff;
+    height: 50px;
+    font-size: larger;
+    width: 400px;
+    position: absolute;
+    top: 10px;
+}
+
+#li {
+    font: bold;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 5px;
+    background-color: transparent;
+    padding: 5px;
+}
+
+#active {
+    background-color: aqua;
+    color: black;
+    border-radius: 5px;
+    font: bold;
+    text-decoration: none;
+    padding: 5px;
+    border: 1px white solid;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin: 0px 30px 0px 0px;
+    column-gap: 5px;
+}
+
+#middle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.change {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: large;
+    margin-top: 30px;
+    height: 30px;
+}
+
+.start {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    height: 500px;
+    margin: 40px;
+    border-radius: 10px;
+    border: 2px rgb(0, 0, 0) solid;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.Pi {
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#ids {
+    margin-right: 30px;
+    font-size: xx-large;
+}
+
+#h1 {
+    margin-top: 20px;
+}
+
+.fa-solid {
+    font-size: 100px;
+}
+
+#pp {
+    color: #ffffff;
+    font: inherit;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+#pii {
+    font: icon;
+    margin-top: revert;
+}
+
+#pi {
+    font-size: 20px;
+}
